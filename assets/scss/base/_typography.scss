@@ -1,0 +1,17 @@
+@use '../abstracts/variables' as *;
+//================================================
+// Base: Typography
+//================================================
+
+body {
+  font-family: $font-family-body;
+  font-weight: $font-weight-regular;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-family-headings;
+  font-weight: $font-weight-bold;
+  color: $dark-color;
+  margin-bottom: $spacing-3;
+}

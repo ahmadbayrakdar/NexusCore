@@ -1,0 +1,21 @@
+// Fintech Demo Overrides
+
+// 1. Color Palette
+$primary-color-fintech: #003366; // Deep Blue
+$secondary-color-fintech: #009975; // Green
+
+// 2. Button Overrides
+.btn-primary-fintech {
+    background-color: $primary-color-fintech;
+    border-color: $primary-color-fintech;
+
+    &:hover {
+        background-color: darken($primary-color-fintech, 10%);
+        border-color: darken($primary-color-fintech, 10%);
+    }
+}
+
+// 3. Text Color Overrides
+.text-primary-fintech {
+    color: $primary-color-fintech !important;
+}

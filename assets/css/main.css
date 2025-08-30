@@ -1,0 +1,231 @@
+.bg-pattern {
+  background-color: #f8f9fa;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 24px;
+}
+
+.btn-primary {
+  background-image: linear-gradient(90deg, #4361ee 0%, #7209b7 100%);
+  border: none;
+  padding: 16px 32px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #4361ee;
+  border: 2px solid #4361ee;
+  padding: 16px 32px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+.btn-secondary:hover {
+  background-color: #4361ee;
+  color: #ffffff;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-card .card-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.pricing-card-highlighted {
+  transform: scale(1.05);
+  border: 2px solid #4361ee;
+}
+
+.blog-card .card-title {
+  font-size: 1.25rem;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+#testimonialCarousel .carousel-control-prev-icon,
+#testimonialCarousel .carousel-control-next-icon {
+  background-color: #4361ee;
+  border-radius: 50%;
+  padding: 24px;
+  background-size: 70%;
+}
+
+section.powering-teams img {
+  width: 75px;
+}
+
+section .teams-images img {
+  width: 100px;
+  height: 100px;
+}
+
+section.investors-section img {
+  width: 100px;
+}
+
+section .dashboard-card img {
+  border: solid 2px;
+}
+
+pre {
+  background-color: #212529;
+  color: #f8f9fa;
+  padding: 16px;
+  border-radius: 5px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.navbar {
+  padding: 16px 0;
+  transition: all 0.3s ease;
+}
+.navbar .navbar-brand {
+  font-size: 1.5rem;
+}
+.navbar .nav-link {
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #4361ee;
+}
+
+section.trusted-by-section img {
+  width: 100px;
+}
+
+#testimonialCarousel div.carousel-item img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.header-transparent {
+  background-color: transparent !important;
+  /* position: absolute; */
+  width: 100%;
+  z-index: 100;
+}
+
+.header-centered .navbar-brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header-with-topbar .top-bar {
+  background-color: #212529;
+  color: #f8f9fa;
+  padding: 8px 0;
+  font-size: 0.9rem;
+}
+
+.hero-section {
+  padding: 64px 0;
+  background-color: #212529;
+  color: #ffffff;
+}
+.hero-section h1 {
+  color: #ffffff;
+}
+
+.hero-video {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+.hero-video video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -100;
+  transform: translateX(-50%) translateY(-50%);
+  background-size: cover;
+}
+.hero-video .hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -50;
+}
+.hero-video .hero-content {
+  z-index: 1;
+}
+
+.footer a:hover {
+  color: #4361ee !important;
+  text-decoration: underline !important;
+}
+.footer .social-icons a {
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.footer-simple {
+  text-align: center;
+}
+
+/*# sourceMappingURL=main.css.map */

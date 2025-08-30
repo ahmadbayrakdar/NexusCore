@@ -1,0 +1,24 @@
+//================================================
+// Main SCSS File
+//================================================
+
+// 1. Abstracts
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+@use 'abstracts/backgrounds';
+
+// 2. Base
+@use 'base/reset';
+@use 'base/typography';
+
+// 3. Components
+@use 'components/buttons';
+@use 'components/cards';
+@use 'components/carousel';
+@use 'components/code';
+@use 'components/dashboard';
+
+// 4. Layouts
+@use 'layouts/navigation';
+@use 'layouts/header';
+@use 'layouts/footer';

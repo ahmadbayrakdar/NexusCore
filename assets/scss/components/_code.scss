@@ -1,0 +1,16 @@
+//================================================
+// Components: Code
+//================================================
+
+pre {
+    background-color: #212529; // $dark-color
+    color: #F8F9FA; // $light-color
+    padding: 16px; // $spacing-3
+    border-radius: 5px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+code {
+    font-family: 'Courier New', Courier, monospace;
+}

@@ -1,0 +1,13 @@
+@use '../abstracts/variables' as *;
+//================================================
+// Components: Carousel
+//================================================
+
+#testimonialCarousel {
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        background-color: $primary-color;
+        border-radius: 50%;
+        padding: $spacing-3;
+    }
+}

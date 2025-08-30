@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusCore - Theme Documentation</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        .container { display: flex; max-width: 1200px; margin: 20px auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .sidebar { width: 250px; background-color: #2c3e50; color: #ecf0f1; padding: 20px; border-top-left-radius: 8px; border-bottom-left-radius: 8px; }
+        .sidebar h2 { color: #ecf0f1; margin-top: 0; border-bottom: 1px solid #34495e; padding-bottom: 10px; }
+        .sidebar ul { list-style: none; padding: 0; }
+        .sidebar ul li { margin-bottom: 10px; }
+        .sidebar ul li a { color: #ecf0f1; text-decoration: none; display: block; padding: 8px 10px; border-radius: 4px; transition: background-color 0.3s ease; }
+        .sidebar ul li a:hover, .sidebar ul li a.active { background-color: #34495e; }
+        .content { flex-grow: 1; padding: 30px; }
+        .content h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 0; }
+        .content h2 { color: #34495e; margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .content section { margin-bottom: 40px; }
+        .content p, .content ul, .content ol { margin-bottom: 15px; }
+        .content pre { background-color: #eee; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .content code { font-family: "Courier New", Courier, monospace; background-color: #e0e0e0; padding: 2px 4px; border-radius: 3px; }
+        .page-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .page-item { background-color: #f9f9f9; border: 1px solid #ddd; border-radius: 5px; padding: 15px; text-align: center; }
+        .page-item h3 { margin-top: 0; color: #2c3e50; }
+        .page-item img { max-width: 100%; height: auto; border: 1px solid #eee; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Documentation</h2>
+            <ul>
+                <li><a href="#getting-started">Getting Started</a></li>
+                <li><a href="#html-structure">HTML Structure</a></li>
+                <li><a href="#css-structure">CSS Structure</a></li>
+                <li><a href="#page-templates">Page Templates</a></li>
+                <li><a href="#components-guide">Components Guide</a></li>
+                <li><a href="#sources-credits">Sources & Credits</a></li>
+            </ul>
+        </aside>
+        <main class="content">
+            <h1>NexusCore - Modern SaaS & Software HTML Template Documentation</h1>
+
+            <section id="getting-started">
+                <h2>Getting Started</h2>
+                <p>Welcome to the NexusCore theme documentation! This guide will help you understand the theme's structure and how to customize it for your needs.</p>
+
+                <h3>File Structure</h3>
+                <p>The main files and folders in your downloaded package are organized as follows:</p>
+                <pre>
+NexusCore_SaaS_HTML_Theme/
+├── docs/
+│   ├── index.html (This documentation)
+│   └── install.html (Installation instructions)
+├── assets/
+│   ├── css/
+│   │   ├── main.css (Compiled CSS)
+│   │   └── main.css.map
+│   ├── images/ (All placeholder images)
+│   ├── js/
+│   │   └── script.js (Main JavaScript file)
+│   └── scss/ (Source SCSS files)
+├── HTML_Pages/ (All 29 HTML pages)
+│   ├── index.html
+│   ├── about.html
+│   ├── blog.html
+│   ├── blog-single.html
+│   ├── careers.html
+│   ├── case-studies.html
+│   ├── case-study-single.html
+│   ├── components.html
+│   ├── contact.html
+│   ├── contact-2.html
+│   ├── demo-fintech.html
+│   ├── demo-marketing.html
+│   ├── demo-startup.html
+│   ├── footer-variations.html
+│   ├── header-variations.html
+│   ├── help.html
+│   ├── index_dashboard.html
+│   ├── index_minimal_conversion.html
+│   ├── index_product_focused.html
+│   ├── index_video_storytelling.html
+│   ├── login.html
+│   ├── pricing.html
+│   ├── pricing-2.html
+│   ├── pricing-3.html
+│   ├── privacy-policy.html
+│   ├── search-results.html
+│   ├── signup.html
+│   ├── terms-of-service.html
+│   └── thank-you.html
+├── License.txt
+└── Readme.txt
+                </pre>
+
+                <h3>How to Edit HTML</h3>
+                <p>All content is structured using standard HTML5. You can open any <code>.html</code> file in your preferred code editor (e.g., VS Code, Sublime Text) and modify the text, images, and links directly. The theme uses a clean and semantic HTML structure, making it easy to navigate and edit.</p>
+
+                <h3>How to Compile SCSS</h3>
+                <p>NexusCore is built with SCSS, offering a powerful way to manage your styles. To compile SCSS into CSS, you need Node.js and npm (Node Package Manager) installed on your system.</p>
+                <ol>
+                    <li><strong>Install Dependencies:</strong> Navigate to the theme's root directory in your terminal and run:
+                        <pre><code>npm install</code></pre>
+                        This will install all necessary Node.js packages, including Sass.
+                    </li>
+                    <li><strong>Compile SCSS:</strong> To compile your SCSS files into <code>assets/css/main.css</code>, use the following command:
+                        <pre><code>npm run compile:sass</code></pre>
+                    </li>
+                    <li><strong>Watch for Changes (Development):</strong> For real-time compilation during development, you can use the watch command:
+                        <pre><code>npm run watch:sass</code></pre>
+                        This command will automatically recompile your CSS every time you save an SCSS file.
+                    </li>
+                </ol>
+            </section>
+
+            <section id="html-structure">
+                <h2>HTML Structure</h2>
+                <p>The theme follows a consistent and modular HTML structure across all pages. Key sections typically include:</p>
+                <ul>
+                    <li><strong><code>&lt;header&gt;</code>:</strong> Contains the navigation menu, logo, and sometimes call-to-action buttons.</li>
+                    <li><strong><code>&lt;main&gt;</code>:</strong> The primary content area of the page, divided into various sections (e.g., hero, features, testimonials, contact forms).</li>
+                    <li><strong><code>&lt;footer&gt;</code>:</strong> Includes copyright information, sitemap links, social media icons, and contact details.</li>
+                </ul>
+                <p>Each section within the <code>&lt;main&gt;</code> tag is typically enclosed in a <code>&lt;section&gt;</code> element with appropriate classes for styling and responsiveness (e.g., Bootstrap grid classes).</p>
+                <pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    ...
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Header Section --&gt;
+    &lt;header&gt;
+        ...
+    &lt;/header&gt;
+
+    &lt;!-- Main Content --&gt;
+    &lt;main&gt;
+        &lt;!-- Hero Section --&gt;
+        &lt;section class="hero-section"&gt;
+            ...
+        &lt;/section&gt;
+
+        &lt;!-- Features Section --&gt;
+        &lt;section class="features-section"&gt;
+            ...
+        &lt;/section&gt;
+
+        &lt;!-- Other content sections --&gt;
+        ...
+    &lt;/main&gt;
+
+    &lt;!-- Footer Section --&gt;
+    &lt;footer&gt;
+        ...
+    &lt;/footer&gt;
+
+    &lt;!-- JavaScript files --&gt;
+    &lt;script src="assets/js/script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                </code></pre>
+            </section>
+
+            <section id="css-structure">
+                <h2>CSS Structure</h2>
+                <p>The theme's styling is managed through SCSS files located in the <code>assets/scss/</code> directory. This modular approach makes it easy to find and modify specific styles.</p>
+                <pre>
+assets/scss/
+├── abstracts/
+│   ├── _backgrounds.scss (Background related styles)
+│   ├── _mixins.scss (Reusable CSS snippets)
+│   └── _variables.scss (Global variables for colors, fonts, spacing)
+├── base/
+│   ├── _reset.scss (Browser reset styles)
+│   └── _typography.scss (Base typography styles)
+├── components/
+│   ├── _buttons.scss (Button styles)
+│   ├── _cards.scss (Card component styles)
+│   ├── _carousel.scss (Carousel styles)
+│   ├── _code.scss (Code block styles)
+│   └── _dashboard.scss (Dashboard specific components)
+├── layouts/
+│   ├── _footer.scss (Footer layout and styles)
+│   ├── _header.scss (Header layout and styles)
+│   └── _navigation.scss (Navigation menu styles)
+└── main.scss (Main entry point for all SCSS files)
+                </pre>
+                <p><strong>How to Change Colors, Fonts, and Spacing:</strong></p>
+                <p>The easiest way to customize the theme's visual appearance is by editing the variables in <code>assets/scss/abstracts/_variables.scss</code>. This file contains global settings for colors, font families, font sizes, spacing units, and more. After making changes, remember to compile your SCSS.</p>
+            </section>
+
+            <section id="page-templates">
+                <h2>Page Templates</h2>
+                <p>NexusCore comes with 29 unique HTML pages, each designed for a specific purpose. Here's a list of the available pages and their typical use cases:</p>
+                <div class="page-list">
+                    <div class="page-item"><h3>404.html</h3><p>Custom error page for broken links.</p></div>
+                    <div class="page-item"><h3>about.html</h3><p>Information about your company or team.</p></div>
+                    <div class="page-item"><h3>blog-single.html</h3><p>Layout for individual blog posts.</p></div>
+                    <div class="page-item"><h3>blog.html</h3><p>Main blog listing page.</p></div>
+                    <div class="page-item"><h3>careers.html</h3><p>Showcase job openings and company culture.</p></div>
+                    <div class="page-item"><h3>case-studies.html</h3><p>Overview of client success stories.</p></div>
+                    <div class="page-item"><h3>case-study-single.html</h3><p>Detailed view of a single case study.</p></div>
+                    <div class="page-item"><h3>components.html</h3><p>A showcase of all UI components.</p></div>
+                    <div class="page-item"><h3>contact-2.html</h3><p>Alternative contact page layout.</p></div>
+                    <div class="page-item"><h3>contact.html</h3><p>Standard contact us page with form.</p></div>
+                    <div class="page-item"><h3>demo-fintech.html</h3><p>Homepage demo for FinTech businesses.</p></div>
+                    <div class="page-item"><h3>demo-marketing.html</h3><p>Homepage demo for Marketing agencies.</p></div>
+                    <div class="page-item"><h3>demo-startup.html</h3><p>Homepage demo for general startups.</p></div>
+                    <div class="page-item"><h3>footer-variations.html</h3><p>Examples of different footer styles.</p></div>
+                    <div class="page-item"><h3>header-variations.html</h3><p>Examples of different header styles.</p></div>
+                    <div class="page-item"><h3>help.html</h3><p>FAQ or help center page.</p></div>
+                    <div class="page-item"><h3>index_dashboard.html</h3><p>Homepage with a dashboard-like layout.</p></div>
+                    <div class="page-item"><h3>index_minimal_conversion.html</h3><p>Homepage focused on minimal design for conversions.</p></div>
+                    <div class="page-item"><h3>index_product_focused.html</h3><p>Homepage highlighting a specific product.</p></div>
+                    <div class="page-item"><h3>index_video_storytelling.html</h3><p>Homepage using video for storytelling.</p></div>
+                    <div class="page-item"><h3>index.html</h3><p>Main default homepage.</p></div>
+                    <div class="page-item"><h3>login.html</h3><p>User login page.</p></div>
+                    <div class="page-item"><h3>pricing-2.html</h3><p>Alternative pricing table layout.</p></div>
+                    <div class="page-item"><h3>pricing-3.html</h3><p>Third pricing table layout option.</p></div>
+                    <div class="page-item"><h3>pricing.html</h3><p>Standard pricing plans page.</p></div>
+                    <div class="page-item"><h3>privacy-policy.html</h3><p>Legal page for privacy policy.</p></div>
+                    <div class="page-item"><h3>search-results.html</h3><p>Page to display search query results.</p></div>
+                    <div class="page-item"><h3>signup.html</h3><p>User registration page.</p></div>
+                    <div class="page-item"><h3>terms-of-service.html</h3><p>Legal page for terms of service.</p></div>
+                    <div class="page-item"><h3>thank-you.html</h3><p>Confirmation page after form submission.</p></div>
+                </div>
+            </section>
+
+            <section id="components-guide">
+                <h2>Components Guide</h2>
+                <p>NexusCore is built with a rich set of reusable UI components, making it easy to build and customize pages. These components are styled primarily through the SCSS files in <code>assets/scss/components/</code>.</p>
+                <ul>
+                    <li><strong>Buttons (<code>_buttons.scss</code>):</strong> Various button styles, sizes, and states.</li>
+                    <li><strong>Cards (<code>_cards.scss</code>):</strong> Flexible card layouts for displaying content blocks, features, or team members.</li>
+                    <li><strong>Carousel (<code>_carousel.scss</code>):</strong> Styles for image or content sliders.</li>
+                    <li><strong>Code (<code>_code.scss</code>):</strong> Styling for code blocks and inline code snippets.</li>
+                    <li><strong>Dashboard (<code>_dashboard.scss</code>):</strong> Specific components for dashboard-like interfaces.</li>
+                </ul>
+                <p>To use a component, simply include the relevant HTML structure in your page and apply the corresponding CSS classes. Refer to the <code>components.html</code> page for a visual showcase of all available components and their usage examples.</p>
+            </section>
+
+            <section id="sources-credits">
+                <h2>Sources and Credits</h2>
+                <p>NexusCore utilizes the following open-source libraries and resources:</p>
+                <ul>
+                    <li><strong>Bootstrap 5:</strong> The most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
+                        <br><a href="https://getbootstrap.com/" target="_blank">Website</a> | <a href="https://github.com/twbs/bootstrap/blob/main/LICENSE" target="_blank">License (MIT)</a></li>
+                    <li><strong>Font Awesome:</strong> The internet's most popular icon set and toolkit.
+                        <br><a href="https://fontawesome.com/" target="_blank">Website</a> | <a href="https://fontawesome.com/license" target="_blank">License (Free: CC BY 4.0, Pro: Commercial)</a></li>
+                    <li><strong>Sass:</strong> CSS extension language.
+                        <br><a href="https://sass-lang.com/" target="_blank">Website</a> | <a href="https://github.com/sass/sass/blob/main/LICENSE" target="_blank">License (MIT)</a></li>
+                    <li><strong>Google Fonts:</strong> For beautiful and performant typography.
+                        <br><a href="https://fonts.google.com/" target="_blank">Website</a> | <a href="https://fonts.google.com/attribution" target="_blank">License (Open Font License)</a></li>
+                    <li><strong>Unsplash:</strong> For high-quality placeholder images.
+                        <br><a href="https://unsplash.com/" target="_blank">Website</a> | <a href="https://unsplash.com/license" target="_blank">License (Unsplash License)</a></li>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

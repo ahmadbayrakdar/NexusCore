@@ -1,0 +1,49 @@
+//================================================
+// Abstracts: Variables
+//================================================
+@use "sass:color";
+
+// 1. Color Palette
+//------------------------------------------------
+
+$primary-color: #4361EE;
+$secondary-color: #7209B7;
+$light-color: #F8F9FA;
+$dark-color: #212529;
+$white: #FFFFFF;
+$black: #000000;
+
+// Gradient
+$primary-gradient: linear-gradient(90deg, $primary-color 0%, $secondary-color 100%);
+
+// 2. Typography
+//------------------------------------------------
+
+// Font Family
+$font-family-headings: 'Inter', sans-serif;
+$font-family-body: 'Inter', sans-serif;
+
+// Font Weight
+$font-weight-regular: 400;
+$font-weight-bold: 700;
+
+// 3. Spacing (8-Point Grid)
+//------------------------------------------------
+
+$base-spacing-unit: 8px;
+$spacing-1: $base-spacing-unit;      // 8px
+$spacing-2: $base-spacing-unit * 2;  // 16px
+$spacing-3: $base-spacing-unit * 3;  // 24px
+$spacing-4: $base-spacing-unit * 4;  // 32px
+$spacing-5: $base-spacing-unit * 5;  // 40px
+$spacing-6: $base-spacing-unit * 6;  // 48px
+$spacing-7: $base-spacing-unit * 7;  // 56px
+$spacing-8: $base-spacing-unit * 8;  // 64px
+
+// 4. Bootstrap Overrides
+//------------------------------------------------
+
+$body-bg: $light-color;
+$body-color: $dark-color;
+$link-color: $primary-color;
+$link-hover-color: color.adjust($primary-color, $lightness: -10%);

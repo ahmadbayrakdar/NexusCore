@@ -1,0 +1,23 @@
+@use '../abstracts/variables' as *;
+//================================================
+// Layouts: Footer
+//================================================
+
+.footer {
+    a:hover {
+        color: $primary-color !important;
+        text-decoration: underline !important;
+    }
+
+    .social-icons a {
+        font-size: 1.2rem;
+        transition: color 0.3s ease;
+    }
+}
+
+// Simple Footer
+.footer-simple {
+    text-align: center;
+}
+
+// Multi-Column Footer is the default

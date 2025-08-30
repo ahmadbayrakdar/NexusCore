@@ -1,0 +1,12 @@
+@use 'variables' as *;
+//================================================
+// Abstracts: Mixins
+//================================================
+
+// Glassmorphism Mixin
+@mixin glassmorphism($blur: 10px, $opacity: 0.1) {
+  background: rgba($white, $opacity);
+  backdrop-filter: blur($blur);
+  -webkit-backdrop-filter: blur($blur);
+  border: 1px solid rgba($white, 0.2);
+}

@@ -1,0 +1,13 @@
+//================================================
+// Components: Dashboard
+//================================================
+
+.dashboard-card {
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.1);
+    }
+}
